@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EON Client</title>
-<meta name="claude:search" content="The home page of EON Client, a Minecraft client in beta. Visitors see the logo, a one-minute film, screenshots of the in-game menu and launcher, the included modules and the launcher status, then find the Discord, YouTube credits and terms of service. It is deep blue with a pixel planet over a blocky night landscape. Also: game client website, launcher landing page.">
+<meta name="description" content="EON is a Minecraft mod in beta with a HUD, PvP and performance modules. Pick your Minecraft version and download it.">
 <link rel="icon" href="img/logo.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
@@ -26,9 +26,13 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-left:-2px}nav a{display:flex;a
 .btn.b{background:var(--blue);color:#fff}.btn.b:hover{background:#0047d1}
 section{padding-block:clamp(56px,8vw,100px)}.lead{margin-top:14px;color:var(--soft)}
 .film{background:var(--deep)}video{display:block;width:100%;height:auto;margin:32px 0 18px;border-radius:10px;background:#000}
-.shots{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:22px;margin:36px 0 44px}.shots>div{display:grid;gap:22px;align-content:space-between}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.071fr);gap:22px;margin:36px 0 0}
 figure{margin:0}figure img{width:100%;border-radius:10px;box-shadow:0 0 0 1px #3b63c066}figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
-.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:18px}.mods li{padding:13px 0;border-top:1px solid #ffffff2b;font-weight:600}
+.find{display:grid;gap:14px;margin:30px 0 22px}.find label{font-weight:700}.find input{width:100%;min-height:56px;padding:0 20px;font:500 18px Archivo,system-ui,sans-serif;color:#0a1636;background:#fff;border:0;border-radius:9px}.find input::placeholder{color:#5b6a92}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:44px;padding:0 17px;border:0;border-radius:7px;background:#16285c;color:#fff;font:600 16px Archivo,system-ui,sans-serif;cursor:pointer}.chips button:hover{background:#1f3a86}.chips button[aria-pressed=true]{background:var(--blue)}
+.pick{display:grid;gap:14px}.v{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:center;padding:26px clamp(18px,3vw,34px);border-radius:12px;background:var(--blue)}.v h3{font-size:clamp(24px,3vw,32px)}.v p{margin-top:6px}.v small{grid-column:1/-1;font-size:14px;color:#dbe7ff;overflow-wrap:anywhere}.none{padding:22px 0;color:var(--soft)}
+.mh{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:52px}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:18px}.mods li{padding:18px 0;border-top:1px solid #ffffff2b}.mods h4{margin:0;font-size:18px;font-weight:700}.mods p{color:var(--soft);font-size:16px}.mods em{font-style:normal;font-weight:650;font-size:15px;color:var(--cyan)}
 .beta{background:var(--blue)}.beta .in,.get .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(32px,6vw,88px)}
 .beta .lead{color:#fff;margin-bottom:26px}.beta li{padding:18px 0;border-top:2px solid #ffffff55}.beta li:first-child{border:0;padding-top:4px}.beta h3{margin-bottom:4px}
 .get{background:var(--navy)}.get .lead{margin-bottom:24px}
@@ -38,40 +42,43 @@ figure{margin:0}figure img{width:100%;border-radius:10px;box-shadow:0 0 0 1px #3
 .credits svg{width:44px;height:44px;margin-bottom:26px;fill:var(--cyan)}.credits span{margin:4px 0 20px;color:var(--soft)}.credits b{margin-top:auto;color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
 .terms{background:#fff;color:#0a1636}.terms .top{margin:14px 0 36px}.terms ol{columns:2;column-gap:clamp(32px,6vw,80px)}.terms li{break-inside:avoid;padding-bottom:28px}.terms h3{margin-bottom:6px}.terms :focus-visible{outline-color:var(--blue)}
 footer{padding-block:32px;font-size:15px;color:var(--soft)}footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}footer img{width:120px}
-@media(max-width:860px){.shots,.credits ul,.beta .in,.get .in{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.terms ol{columns:1}header{justify-content:flex-start}nav{gap:0 14px;font-size:16px}.hero{min-height:800px}}
+@media(max-width:860px){.shots,.credits ul,.beta .in,.get .in{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:repeat(2,minmax(0,1fr))}.v{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.terms ol{columns:1}.mods{grid-template-columns:minmax(0,1fr)}header{justify-content:flex-start}nav{gap:0 14px;font-size:16px}.hero{min-height:800px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <div class="hero" id="top"><canvas id="sky" aria-hidden="true"></canvas>
-<header><nav aria-label="Main"><a href="#film">Film</a><a href="#game">Game</a><a href="#beta">Beta</a><a href="#launcher">Launcher</a><a href="#credits">Credits</a><a href="#terms">Terms</a></nav></header>
-<main class="in say"><img src="img/logo.png" width="900" height="530" alt="EON Client"><h1>We’re in beta</h1><p>EON is a Minecraft client we’re still building. We’re figuring things out as we go, so come break it with us.</p>
-<div class="btns"><a class="btn" href="https://discord.gg/kgHrFypgM" target="_blank" rel="noopener">Join the Discord</a><a class="btn b" href="#launcher">Launcher status</a></div></main></div>
+<header><nav aria-label="Main"><a href="#mod">Get the mod</a><a href="#film">Film</a><a href="#beta">Beta</a><a href="#credits">Credits</a><a href="#terms">Terms</a></nav></header>
+<main class="in say"><img src="img/logo.png" width="900" height="530" alt="EON Client"><h1>Play EON as a mod</h1><p>The full client is taking a while, so you can play EON as a mod first. It’s in beta and we’re still figuring things out.</p>
+<div class="btns"><a class="btn" href="#mod">Get the mod</a><a class="btn b" href="https://discord.gg/kgHrFypgM" target="_blank" rel="noopener">Join the Discord</a></div></main></div>
+
+<section class="mod" id="mod"><div class="in"><h2>Get the EON mod</h2><p class="lead">Pick your Minecraft version, or search for a version or a module. Each file works with exactly one version.</p>
+<div class="find"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Try 26.3 or crosshair"><div class="chips" id="chips" role="group" aria-label="Minecraft version"></div></div>
+<div class="pick" id="pick" aria-live="polite"></div>
+<div class="mh"><h3 id="mt">Modules</h3><div class="chips" id="cats" role="group" aria-label="Module type"></div></div><ul class="mods" id="mods"></ul>
+<noscript><ul><li><a href="mods/EON-Client-Mod-2.4.0-for-26.4.1.jar">EON mod for Minecraft 26.4.1</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-26.4.jar">EON mod for Minecraft 26.4</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-26.3.jar">EON mod for Minecraft 26.3</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-26.2.jar">EON mod for Minecraft 26.2</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-26.1.2.jar">EON mod for Minecraft 26.1.2</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-26.1.1.jar">EON mod for Minecraft 26.1.1</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-26.1.jar">EON mod for Minecraft 26.1</a></li><li><a href="mods/EON-Client-Mod-2.4.0-for-1.21.11.jar">EON mod for Minecraft 1.21.11</a></li></ul></noscript></div></section>
 
 <section class="film" id="film"><div class="in"><h2>Watch EON in action</h2><video controls playsinline preload="metadata" poster="video/poster.jpg" width="1920" height="1080" aria-label="EON Client film, 71 seconds, with music"><source src="video/eon-client-film.mp4" type="video/mp4"></video><p><b>What you’re seeing:</b> a staged preview with test players and a recreated install. Ranks, capes, friends, chat and starting the game straight from EON aren’t live yet. For now, EON plays through the Minecraft Launcher.</p></div></section>
 
-<section id="game"><div class="in"><h2>One menu for your HUD, PvP and mods</h2><p class="lead">Switch modules on and off, change their options and move your HUD around without leaving the game.</p>
-<div class="shots"><figure><img src="img/menu.jpg" alt="The EON menu in game, with a grid of modules such as Keystrokes, CPS and Toggle sprint that can be enabled or disabled"><figcaption>The EON menu</figcaption></figure>
-<div><figure><img src="img/title.jpg" alt="The EON title screen with the logo, a ringed blue planet and buttons for Singleplayer and Multiplayer"><figcaption>The title screen, on Minecraft 1.21.11</figcaption></figure>
-<figure><img src="img/launcher.jpg" alt="The EON launcher home page with a profile picker and a Play button"><figcaption>The launcher</figcaption></figure></div></div>
-<h3>Some of the modules</h3><ul class="mods"><li>Keystrokes</li><li>CPS</li><li>Toggle sprint</li><li>Armor status</li><li>Potion effects</li><li>Crosshair</li><li>Hit color</li><li>Nametags</li><li>FPS</li><li>Ping</li><li>Memory</li><li>Coordinates</li></ul></div></section>
+<section id="game"><div class="in"><h2>One menu for your HUD, PvP and mods</h2><p class="lead">Press Right Shift in game. Switch modules on and off, change their options, save presets and move your HUD around without leaving the game.</p>
+<div class="shots"><figure><img src="img/menu.jpg" alt="The EON menu in game, with a grid of modules such as Keystrokes, CPS and Toggle sprint that can be enabled or disabled"><figcaption>The EON menu</figcaption></figure><figure><img src="img/title.jpg" alt="The EON title screen with the logo, a ringed blue planet and buttons for Singleplayer and Multiplayer"><figcaption>The title screen</figcaption></figure></div></div></section>
 
 <section class="beta" id="beta"><div class="in"><div><h2>Yes, it’s a beta. Expect bugs.</h2><p class="lead">Found one? Tell us in the Discord what you were doing and what happened. A screenshot helps.</p><a class="btn" href="https://discord.gg/kgHrFypgM" target="_blank" rel="noopener">Report a bug</a></div>
 <ul><li><h3>Things will break</h3><p>Crashes, glitches and half-finished parts are normal right now. Back up any worlds and settings you care about.</p></li>
 <li><h3>Things will change</h3><p>Anything can be added, reworked or removed between versions while we work out what EON should be.</p></li>
-<li><h3>Not everything is switched on</h3><p>You’ll see friends, ranks and capes in the menus. Those aren’t working for players yet.</p></li></ul></div></section>
+<li><h3>Not everything is switched on</h3><p>You’ll see friends, chat, ranks and capes in the menus. Those need our server, which isn’t online yet.</p></li></ul></div></section>
 
-<section class="get" id="launcher"><div class="in"><div><h2>The launcher isn’t out yet</h2><p class="lead">We’re still testing it. When it’s ready, the Windows download will be right here. Don’t trust copies from random sites or DMs.</p><a class="btn b" href="https://discord.gg/kgHrFypgM" target="_blank" rel="noopener">Get news in the Discord</a></div>
-<div><h3 style="margin-bottom:22px">How it will work</h3><ol><li><h3>Install EON</h3><p>Run the setup file and create a profile.</p></li><li><h3>Press Play in EON</h3><p>Close the Minecraft Launcher first. EON adds itself to it.</p></li><li><h3>Start it from the Minecraft Launcher</h3><p>Choose EON Client and press Play, using the Minecraft account you already have.</p></li></ol></div></div></section>
+<section class="get" id="client"><div class="in"><div><h2>How to install the mod</h2><p class="lead">You need your own copy of Minecraft: Java Edition. The EON mod runs on Fabric, a free mod loader.</p><a class="btn b" href="https://discord.gg/kgHrFypgM" target="_blank" rel="noopener">Get help in the Discord</a></div>
+<ol><li><h3>Install Fabric</h3><p>Get the installer from <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">fabricmc.net</a> and choose the same Minecraft version as your EON file.</p></li><li><h3>Add two files</h3><p>Put the EON file and <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Fabric API</a> for that version in the <b>mods</b> folder inside your Minecraft folder.</p></li><li><h3>Play</h3><p>Start the Fabric profile in the Minecraft Launcher. Press Right Shift in game to open EON.</p></li><li><h3>The full client comes later</h3><p>There’s no EON launcher to download yet. If someone sends you one, don’t open it.</p></li></ol></div></section>
 
 <section class="credits" id="credits"><div class="in"><h2>Credits</h2><ul>
 <li><a href="https://www.youtube.com/@kippixmc/videos" target="_blank" rel="noopener"><svg viewBox="0 0 10 9" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 1h1v1h1v1h1V2h1V0h2v2h1v1h1V2h1V1h1v6H0zM0 8h10v1H0z"/></svg><h3>KippixMC</h3><span>Owner of EON Client</span><b>Watch on YouTube</b></a></li>
 <li><a href="https://www.youtube.com/@EONClient" target="_blank" rel="noopener"><svg viewBox="0 0 12 10" aria-hidden="true"><path fill-rule="evenodd" d="M2 1h8a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm3 2v4l3.4-2z"/></svg><h3>EON Client on YouTube</h3><span>The official channel</span><b>Watch on YouTube</b></a></li>
 <li><a href="https://discord.gg/kgHrFypgM" target="_blank" rel="noopener"><svg viewBox="0 0 12 11" aria-hidden="true"><path fill-rule="evenodd" d="M2 0h8a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H6l-3 3V8H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm1 3v2h2V3zm4 0v2h2V3z"/></svg><h3>EON Client Discord</h3><span>News, bug reports and ideas</span><b>Join the server</b></a></li></ul></div></section>
 
-<section class="terms" id="terms"><div class="in"><h2>Terms of service</h2><p class="top">Last updated December 26, 2026. These terms cover this website, EON Client and its launcher (“EON”). By using EON, you agree to them. If you don’t agree, please don’t use it.</p><ol>
+<section class="terms" id="terms"><div class="in"><h2>Terms of service</h2><p class="top">Last updated December 27, 2026. These terms cover this website, the EON Client mod and any later EON client or launcher (“EON”). By using EON, you agree to them. If you don’t agree, please don’t use it.</p><ol>
 <li><h3>EON is beta software</h3><p>EON is unfinished. It may crash, lose settings, conflict with other mods or stop working after an update. Features can change or disappear without notice. Back up anything important first.</p></li>
 <li><h3>Who can use it</h3><p>You need to be old enough to agree to these terms where you live. If you aren’t, a parent or guardian must agree for you.</p></li>
-<li><h3>Your Minecraft account</h3><p>EON adds its own entry to the official Minecraft Launcher and files to your Minecraft folder. You need your own legitimate copy of Minecraft, and you must follow the Minecraft EULA and Microsoft’s terms. You’re responsible for your account. We will never ask for your password in Discord or on YouTube.</p></li>
+<li><h3>Your Minecraft account</h3><p>EON is a Fabric mod that you add to your own Minecraft folder. You need your own legitimate copy of Minecraft, and you must follow the Minecraft EULA and Microsoft’s terms. You’re responsible for your account. We will never ask for your password in Discord or on YouTube.</p></li>
 <li><h3>Multiplayer servers</h3><p>Every server sets its own rules about clients and mods. Check them before you join. We aren’t responsible for bans, kicks or other penalties you receive.</p></li>
 <li><h3>What you can’t do</h3><p>Don’t use EON to break the law, harm other people or disrupt servers. Don’t add malware to it, sell it, pretend you made it, or share modified copies as the official version.</p></li>
 <li><h3>Ownership</h3><p>The EON Client name, original code and original artwork belong to their creators. You may use EON for personal, non-commercial play. Third-party parts stay under their own licenses, and those licenses apply to them.</p></li>
@@ -111,4 +118,25 @@ function draw(){
  g.fillStyle='#050b1f';g.fillRect(0,h-2,w,2);
 }
 new ResizeObserver(draw).observe(cv);draw();
-}</script></body></html>
+}
+{
+const EON='2.4.0',V=[["26.4.1",25,"0.19",655,"6e596151d9221b51f399e210bc5c2d556ae3c187df34a2da9ae1479dd8de43f8"],["26.4",25,"0.19",655,"61c697c166e88409f39a4e7007e648156b8c78f312c55c891bbcbf68412495f0"],["26.3",25,"0.19",654,"32e79edf8748de9c856912bcd4cbe457b48ad119627d7f03a0e9cc72fec9e923"],["26.2",25,"0.19",654,"221e1b4876f3be4cd0f0d7011f74806b4466cc0ee9ab7ff88f76d4ea0333e289"],["26.1.2",25,"0.19",654,"3340c32b24f604883e5260ef9442fe43172c9a47299eb3fdc7990f2b87de1a37"],["26.1.1",25,"0.19",654,"662fed87c71afdd01a464c1a6fcfd1af8ada0c202eb2a7a65dfc8b3e170b45af"],["26.1",25,"0.19",654,"4cbc08c54314e1b45d01d44dcfc8447f07c80e5294e259d39fc78b3a3b374bd7"],["1.21.11",21,"0.18",656,"c253c12402c0c56bd4aade08af7502ff16378d70235dcfc2abab1e6202f333e0"]],M=[["Keystrokes","HUD","Shows the keys and buttons you press."],["CPS","HUD","Clicks per second, for the left or both buttons."],["Armor status","HUD","Your armor, held item and their durability."],["Potion effects","HUD","Active effects with their time left."],["FPS","HUD","Frames per second."],["Ping","HUD","Your connection delay, as reported by the server."],["Memory","HUD","How much of its memory Minecraft is using."],["Coordinates","HUD","Position, direction and biome."],["Toggle sprint","PvP","Keep sprinting or sneaking without holding the key."],["Crosshair","PvP","Your own crosshair shape and color, with an attack cooldown bar."],["Hit color","PvP","Changes the red flash on players and mobs you hit."],["Nametags","PvP","Shows the EON logo and rank beside players who use EON.",1],["Entity distance","Performance","Skips drawing far mobs and items. Players are always drawn."],["Particle limit","Performance","Thins out particles and stops explosions from flooding the screen."],["Background saver","Performance","Lowers FPS while another window is in front."],["Faster loading","Performance","Skips the fade after the loading screen."],["EON main menu","Performance","Replaces the Minecraft title screen. You can turn it off."]],$=i=>document.getElementById(i),q=$('q');
+let ver='',cat='All';
+const link=v=>`mods/EON-Client-Mod-${EON}-for-${v}.jar`;
+const isVer=t=>/^\d+(\.\d*)*$/.test(t);
+function show(){
+ const t=q.value.trim().toLowerCase().replace(/^(minecraft|mc|v)\s*/,''),num=isVer(t);
+ let list=ver?V.filter(v=>v[0]===ver):num?V.filter(v=>v[0].startsWith(t)):V.slice(0,1);
+ const ms=M.filter(m=>(cat==='All'||m[1]===cat)&&(!t||num||(m[0]+' '+m[1]+' '+m[2]).toLowerCase().includes(t)));
+ $('chips').innerHTML=V.map(v=>`<button type="button" data-v="${v[0]}" aria-pressed="${v[0]===ver}">${v[0]}</button>`).join('');
+ $('cats').innerHTML=['All','HUD','PvP','Performance'].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+ $('pick').innerHTML=list.map(v=>`<div class="v"><div><h3>EON for Minecraft ${v[0]}</h3><p>${!ver&&!num?'Newest version. ':''}Needs Fabric Loader ${v[2]} or newer, <a href="https://modrinth.com/mod/fabric-api/versions?g=${v[0]}" target="_blank" rel="noopener">Fabric API for ${v[0]}</a> and Java ${v[1]}.</p></div><a class="btn" href="${link(v[0])}" download>Download (${v[3]} KB)</a><small>EON ${EON}, beta. SHA-256: ${v[4]}</small></div>`).join('')||'<p class="none">There’s no EON mod for that version yet. Pick one of the versions above.</p>';
+ $('mt').textContent=`${ms.length} ${ms.length===1?'module':'modules'}${ver?' in EON for '+ver:', in every version'}`;
+ $('mods').innerHTML=ms.map(m=>`<li><h4>${m[0]}</h4><p>${m[2]}</p>${m[3]?'<em>Needs our server, which isn’t online yet</em>':''}</li>`).join('')||'<li><p>No module matches that search.</p></li>';
+}
+q.addEventListener('input',()=>{if(isVer(q.value.trim()))ver='';show()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;ver=ver===v?'':v;if(isVer(q.value.trim()))q.value='';show();$('chips').querySelector(`[data-v="${v}"]`).focus()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;show();$('cats').querySelector(`[data-c="${cat}"]`).focus()});
+show();
+}
+</script></body></html>
