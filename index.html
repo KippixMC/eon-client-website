@@ -30,7 +30,7 @@ section{padding-block:clamp(56px,8vw,100px)}.lead{margin-top:14px;color:var(--so
 figure{margin:0}figure img{width:100%;border-radius:10px;box-shadow:0 0 0 1px #3b63c066}figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
 .find{display:grid;gap:14px;margin:30px 0 22px}.find label{font-weight:700}.find input{width:100%;min-height:56px;padding:0 20px;font:500 18px Archivo,system-ui,sans-serif;color:#0a1636;background:#fff;border:0;border-radius:9px}.find input::placeholder{color:#5b6a92}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:44px;padding:0 17px;border:0;border-radius:7px;background:#16285c;color:#fff;font:600 16px Archivo,system-ui,sans-serif;cursor:pointer}.chips button:hover{background:#1f3a86}.chips button[aria-pressed=true]{background:var(--blue)}
-.pick{display:grid;gap:14px}.v{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:center;padding:26px clamp(18px,3vw,34px);border-radius:12px;background:var(--blue)}.dl{display:grid;gap:10px}.dl .btn{text-align:center;justify-content:center}.v h3{font-size:clamp(24px,3vw,32px)}.v p{margin-top:6px}.v small{grid-column:1/-1;font-size:14px;color:#dbe7ff;overflow-wrap:anywhere}.got{margin-top:18px}.got b{font-size:26px}.got small{display:block;margin-top:4px;font-size:12px;color:var(--soft)}.none{padding:22px 0;color:var(--soft)}
+.pick{display:grid;gap:14px}.v{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:center;padding:26px clamp(18px,3vw,34px);border-radius:12px;background:var(--blue)}.dl{display:grid;gap:10px}.dl .btn{text-align:center;justify-content:center}.v h3{font-size:clamp(24px,3vw,32px)}.v p{margin-top:6px}.v small{grid-column:1/-1;font-size:14px;color:#dbe7ff;overflow-wrap:anywhere}.none{padding:22px 0;color:var(--soft)}
 .mh{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:52px}
 .mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:18px}.mods li{padding:18px 0;border-top:1px solid #ffffff2b}.mods h4{margin:0;font-size:18px;font-weight:700}.mods p{color:var(--soft);font-size:16px}.mods em{font-style:normal;font-weight:650;font-size:15px;color:var(--cyan)}
 .beta{background:var(--blue)}.beta .in,.get .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(32px,6vw,88px)}
@@ -54,7 +54,6 @@ footer{padding-block:32px;font-size:15px;color:var(--soft)}footer .in{display:fl
 <section class="mod" id="mod"><div class="in"><h2>Get the EON mod</h2><p class="lead">Pick your Minecraft version, or search for a version or a module. Each file works with exactly one version.</p>
 <div class="find"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Try 26.3 or crosshair"><div class="chips" id="chips" role="group" aria-label="Minecraft version"></div></div>
 <div class="pick" id="pick" aria-live="polite"></div>
-<div class="got" id="got" hidden><p><b id="gotn"></b> <span id="gotw"></span></p><small id="gots"></small></div>
 <div class="mh"><h3 id="mt">Modules</h3><div class="chips" id="cats" role="group" aria-label="Module type"></div></div><ul class="mods" id="mods"></ul>
 <noscript><ul><li><a href="mods/EON-Client-Mod-2.4.1-for-26.4.1.jar">EON mod for Minecraft 26.4.1</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-26.4.jar">EON mod for Minecraft 26.4</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-26.3.jar">EON mod for Minecraft 26.3</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-26.2.jar">EON mod for Minecraft 26.2</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-26.1.2.jar">EON mod for Minecraft 26.1.2</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-26.1.1.jar">EON mod for Minecraft 26.1.1</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-26.1.jar">EON mod for Minecraft 26.1</a></li><li><a href="mods/EON-Client-Mod-2.4.1-for-1.21.11.jar">EON mod for Minecraft 1.21.11</a></li></ul></noscript></div></section>
 
@@ -84,7 +83,7 @@ footer{padding-block:32px;font-size:15px;color:var(--soft)}footer .in{display:fl
 <li><h3>What you can’t do</h3><p>Don’t use EON to break the law, harm other people or disrupt servers. Don’t add malware to it, sell it, pretend you made it, or share modified copies as the official version.</p></li>
 <li><h3>Ownership</h3><p>The EON Client name, original code and original artwork belong to their creators. You may use EON for personal, non-commercial play. Third-party parts stay under their own licenses, and those licenses apply to them.</p></li>
 <li><h3>Feedback</h3><p>If you send us ideas or bug reports, we may use them to improve EON without owing you payment.</p></li>
-<li><h3>Other sites</h3><p>Discord, YouTube and GitHub run under their own terms and privacy policies. GitHub hosts this site and counts the mod downloads. We only see the total, not who downloaded it. We don’t control those services.</p></li>
+<li><h3>Other sites</h3><p>Discord and YouTube run under their own terms and privacy policies. We don’t control those services.</p></li>
 <li><h3>No warranty</h3><p>EON is provided “as is” and “as available”, without warranties of any kind, as far as the law allows.</p></li>
 <li><h3>Limits on liability</h3><p>As far as the law allows, the people behind EON aren’t liable for lost worlds, lost data, account penalties, device problems or other losses from using it. Nothing here removes rights the law says you can’t give up.</p></li>
 <li><h3>Ending access</h3><p>You can stop using EON at any time. We may pause or end the project, or block someone who breaks these terms.</p></li>
@@ -123,7 +122,7 @@ new ResizeObserver(draw).observe(cv);draw();
 {
 const EON='2.4.1',V=[["26.4.1",25,"0.20",837,"6aaae30a6e0622accbf2e004ed2c97b19180b1760f06ab393886c64eb3583f76","0.170.1+26.4.1"],["26.4",25,"0.20",837,"3057f53832cc261fff3c08f10af20480daf8a4a52a313bee5b2e1fe25a577e00","0.170.1+26.4.1"],["26.3",25,"0.19.3",837,"29ff1ea9971d4702d8d717c7d88f92c97f17cdc4bce8bf6c47faa18ea967d1e7","0.170.0+26.3"],["26.2",25,"0.19",837,"1e1b96cb79f5f2f3f924a55bfd9e288579f4645e316c57ce727fef79df470cec","0.161.2+26.2"],["26.1.2",25,"0.19",837,"2b1499cc44e468d56bc90ef2ab585ac55864ec65d7d2c3a6ae458c2a03396551","0.155.5+26.1.2"],["26.1.1",25,"0.19",837,"02b7073814d563f3cc55dd27cf7d2b226efc191e8a283aae3637271165e26edc","0.155.5+26.1.2"],["26.1",25,"0.19",837,"176a0065db6aaf29215a1b5cff51cda4c5c4a997dc759e6320400325affae056","0.155.5+26.1.2"],["1.21.11",21,"0.18",838,"eecc592a6af0d25afd0a28ecb7ca2428f81aacc3015a6847c48838319e4b745d","0.141.7+1.21.11"]],M=[["FPS","HUD","Frames per second."],["Ping","HUD","Your connection delay, as reported by the server."],["Memory","HUD","How much of its memory Minecraft is using."],["Coordinates","HUD","Position, direction and biome."],["Nametags","HUD","Shows an EON logo in the color of their rank beside players who use EON.",1],["EON main menu","HUD","Replaces the Minecraft title screen. You can turn it off."],["Keystrokes","PvP","Shows the keys and buttons you press."],["CPS","PvP","Clicks per second, for the left or both buttons."],["Armor status","PvP","Your armor, held item and their durability."],["Potion effects","PvP","Active effects with their time left."],["Toggle sprint","PvP","Keep sprinting or sneaking without holding the key."],["Crosshair","PvP","Your own crosshair shape and color, with an attack cooldown bar."],["Hit color","PvP","Changes the red flash on players and mobs you hit."],["Entity distance","Performance","Skips drawing far mobs and items. Players are always drawn."],["Particle limit","Performance","Thins out particles and stops explosions from flooding the screen."],["Background saver","Performance","Lowers FPS while another window is in front."],["Faster loading","Performance","Skips the fade after the loading screen."]],$=i=>document.getElementById(i),q=$('q');
 let ver='',cat='All';
-const REL={},file=v=>`EON-Client-Mod-${EON}-for-${v}.jar`,link=v=>REL[file(v)]||'mods/'+file(v),api=f=>`mods/fabric-api/fabric-api-${encodeURIComponent(f)}.jar`;
+const link=v=>`mods/EON-Client-Mod-${EON}-for-${v}.jar`,api=f=>`mods/fabric-api/fabric-api-${encodeURIComponent(f)}.jar`;
 const isVer=t=>/^\d+(\.\d*)*$/.test(t);
 function show(){
  const t=q.value.trim().toLowerCase().replace(/^(minecraft|mc|v)\s*/,''),num=isVer(t);
@@ -139,18 +138,5 @@ q.addEventListener('input',()=>{if(isVer(q.value.trim()))ver='';show()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;ver=ver===v?'':v;if(isVer(q.value.trim()))q.value='';show();$('chips').querySelector(`[data-v="${v}"]`).focus()});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;show();$('cats').querySelector(`[data-c="${cat}"]`).focus()});
 show();
-// Download counter: GitHub counts each download of a release file. Only EON mod files count.
-fetch('https://api.github.com/repos/KippixMC/eon-client-website/releases?per_page=100').then(r=>r.ok?r.json():Promise.reject()).then(rs=>{
- let n=0,since='';
- for(const r of rs)for(const a of r.assets)if(/^EON-Client-Mod-.*\.jar$/.test(a.name)){
-  n+=a.download_count;if(!since||a.created_at<since)since=a.created_at;
-  const v=V.find(v=>file(v[0])===a.name);if(v&&a.digest==='sha256:'+v[4])REL[a.name]=a.browser_download_url;
- }
- if(!since)return;
- for(const a of document.querySelectorAll('.v .btn[href^="mods/EON"]'))a.href=REL[a.getAttribute('href').slice(5)]||a.href;
- $('gotn').textContent=n.toLocaleString('en-US');$('gotw').textContent=n===1?'download of the EON mod':'downloads of the EON mod';
- $('gots').textContent=`Counted by GitHub since ${new Date(since).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}, when we added this counter. Earlier downloads aren’t included. Someone who downloads twice counts twice.`;
- $('got').hidden=false;
-}).catch(e=>console.warn('Download count unavailable',e));
 }
 </script></body></html>
