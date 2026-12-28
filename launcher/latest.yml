@@ -1,7 +1,7 @@
-version: 3.0.0
+version: 3.1.0
 files:
-  - url: EON-Client-Beta-Launcher-Setup-3.0.0.exe
-    sha512: jO+iheg/7VD/cXow2yu5fW1K7HNeG9h4MHFijKCXEjF37rbGDocG17B9MM3lL1PW3AhMUm2zYOnYt0u4MQCLrQ==
-path: EON-Client-Beta-Launcher-Setup-3.0.0.exe
-sha512: jO+iheg/7VD/cXow2yu5fW1K7HNeG9h4MHFijKCXEjF37rbGDocG17B9MM3lL1PW3AhMUm2zYOnYt0u4MQCLrQ==
-releaseDate: '2026-12-28T03:21:59.649Z'
+  - url: EON-Client-Beta-Launcher-Setup-3.1.0.exe
+    sha512: LsXhYDJS1WT0HgesmifuiqJ15k5lN67DHfVsfiWvxv5zHrVra3rPDq0S0Mq39iJILB988zgS0Mko9I+sh00feQ==
+path: EON-Client-Beta-Launcher-Setup-3.1.0.exe
+sha512: LsXhYDJS1WT0HgesmifuiqJ15k5lN67DHfVsfiWvxv5zHrVra3rPDq0S0Mq39iJILB988zgS0Mko9I+sh00feQ==
+releaseDate: '2026-12-28T04:52:27.544Z'
